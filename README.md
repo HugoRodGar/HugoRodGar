@@ -9,7 +9,9 @@
   <a href="https://github.com/HugoRodGar"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Java+%7C+Kotlin+%7C+Jetpack+Compose;Clean+Architecture+%2B+Testing;Docker+%7C+Oracle+%7C+MariaDB;Siempre+aprendiendo+cosas+nuevas"></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Sobre%20m%C3%AD&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Sobre mí"></p>
+<br>
+<br>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=2d3258&height=40&section=header&text=Sobre%20m%C3%AD&fontSize=18&fontColor=c9d1ff&fontAlignY=50" width="100%" alt="Sobre mí"></div>
 
 <p align="center">
 He estudiado <b>SMR</b> y <b>DAM</b>.<br>
@@ -41,7 +43,9 @@ desde la interfaz hasta la base de datos.
 
 </div>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Mi%20stack&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Mi stack"></p>
+<br>
+<br>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=2d3258&height=40&section=header&text=Mi%20stack&fontSize=18&fontColor=c9d1ff&fontAlignY=50" width="100%" alt="Mi stack"></div>
 
 <h3 align="center">Lenguajes</h3>
 <p align="center">
@@ -78,23 +82,30 @@ desde la interfaz hasta la base de datos.
   <img src="https://img.shields.io/badge/Interfaces_XML-65A30D?style=for-the-badge">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Mi%20actividad&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Mi actividad"></p>
+<br>
+<br>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=2d3258&height=40&section=header&text=Mi%20actividad&fontSize=18&fontColor=c9d1ff&fontAlignY=50" width="100%" alt="Mi actividad"></div>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=HugoRodGar&theme=tokyonight&hide_border=true">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Contribuciones&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Contribuciones"></p>
+<br>
+<br>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=2d3258&height=40&section=header&text=Contribuciones&fontSize=18&fontColor=c9d1ff&fontAlignY=50" width="100%" alt="Contribuciones"></div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HugoRodGar/HugoRodGar/output/github-snake-dark.svg" alt="Snake">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Conecta%20conmigo&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" alt="Conecta conmigo"></p>
+<br>
+<br>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=2d3258&height=40&section=header&text=Conecta%20conmigo&fontSize=18&fontColor=c9d1ff&fontAlignY=50" width="100%" alt="Conecta conmigo"></div>
 
 <p align="center">
   <a href="https://github.com/HugoRodGar"><img src="https://img.shields.io/badge/GitHub-HugoRodGar-181717?style=for-the-badge&logo=github"></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer">
+
 
